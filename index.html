@@ -7,41 +7,41 @@
     <style>
         :root {
             --system-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
-            
+
             /* Light Theme (Apple-inspired) */
-            --bg-color: #f4f4f5; 
+            --bg-color: #f4f4f5;
             --pane-bg-color: #ffffff;
-            --header-bg-color: #f9f9f9; 
-            --text-color: #1d1d1f; 
-            --text-color-secondary: #6e6e73; 
-            --border-color: #dcdcdc; 
+            --header-bg-color: #f9f9f9;
+            --text-color: #1d1d1f;
+            --text-color-secondary: #6e6e73;
+            --border-color: #dcdcdc;
             --textarea-bg-color: #ffffff;
             --textarea-text-color: #1d1d1f;
-            --control-bg-color: rgba(248, 248, 248, 0.85); 
+            --control-bg-color: rgba(248, 248, 248, 0.85);
             --control-bg-color-rgb: 248, 248, 248; /* For rgba usage */
             --button-bg-color: #e9e9eb;
             --button-text-color: #1d1d1f;
             --button-hover-bg-color: #dedee0;
             --button-active-bg-color: #d1d1d3;
-            --button-border-color: transparent; 
+            --button-border-color: transparent;
             --input-bg-color: #f0f0f0;
             --input-border-color: #c6c6c8;
             --shadow-color: rgba(0,0,0,0.06);
             --shadow-stronger-color: rgba(0,0,0,0.1);
-            --accent-color: #007aff; 
+            --accent-color: #007aff;
             --footer-text-color: #8a8a8e;
         }
 
         body.dark-theme {
-            --bg-color: #1c1c1e; 
+            --bg-color: #1c1c1e;
             --pane-bg-color: #2c2c2e;
-            --header-bg-color: #3a3a3c; 
-            --text-color: #f5f5f7; 
+            --header-bg-color: #3a3a3c;
+            --text-color: #f5f5f7;
             --text-color-secondary: #8e8e93;
             --border-color: #38383a;
             --textarea-bg-color: #2c2c2e;
             --textarea-text-color: #f5f5f7;
-            --control-bg-color: rgba(30, 30, 32, 0.85); 
+            --control-bg-color: rgba(30, 30, 32, 0.85);
             --control-bg-color-rgb: 30, 30, 32; /* For rgba usage */
             --button-bg-color: #3a3a3c;
             --button-text-color: #f5f5f7;
@@ -92,7 +92,7 @@
             display: flex;
             flex-basis: 45%;
             min-height: 220px;
-            gap: 15px; 
+            gap: 15px;
             padding: 15px 15px 7px 15px;
         }
 
@@ -101,7 +101,7 @@
             flex-direction: column;
             flex: 1;
             background-color: var(--pane-bg-color);
-            border-radius: 12px; 
+            border-radius: 12px;
             box-shadow: 0 3px 8px var(--shadow-color), 0 1px 2px var(--shadow-stronger-color);
             overflow: hidden;
             transition: background-color 0.3s, box-shadow 0.3s;
@@ -109,10 +109,10 @@
 
         .editor-pane h2 {
             margin: 0;
-            padding: 12px 18px; 
+            padding: 12px 18px;
             background-color: var(--header-bg-color);
-            font-size: 0.95em; 
-            font-weight: 500; 
+            font-size: 0.95em;
+            font-weight: 500;
             color: var(--text-color);
             border-bottom: 1px solid var(--border-color);
             transition: background-color 0.3s, border-color 0.3s, color 0.3s;
@@ -124,48 +124,48 @@
             border: none;
             outline: none;
             font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace;
-            font-size: 0.9em; 
+            font-size: 0.9em;
             line-height: 1.5;
             resize: none;
             background-color: var(--textarea-bg-color);
             color: var(--textarea-text-color);
             transition: background-color 0.3s, color 0.3s;
-            border-bottom-left-radius: 12px; 
+            border-bottom-left-radius: 12px;
             border-bottom-right-radius: 12px;
         }
         textarea:focus-visible {
-            box-shadow: inset 0 0 0 2px var(--accent-color); 
+            box-shadow: inset 0 0 0 2px var(--accent-color);
         }
 
 
         .preview-container {
-            flex-grow: 1; 
+            flex-grow: 1;
             padding: 7px 15px 15px 15px;
             display: flex;
             flex-direction: column;
         }
-        
+
         .preview-header {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            margin: 0 0 8px 0; 
+            margin: 0 0 8px 0;
             padding: 0 10px 0 18px; /* Adjusted padding for button */
-            height: 48px; 
-            background-color: var(--pane-bg-color); 
+            height: 48px;
+            background-color: var(--pane-bg-color);
             font-weight: 500;
             color: var(--text-color);
             border-top-left-radius: 12px;
             border-top-right-radius: 12px;
             border: 1px solid var(--border-color);
-            border-bottom: none; 
-            box-shadow: 0 3px 8px var(--shadow-color); 
+            border-bottom: none;
+            box-shadow: 0 3px 8px var(--shadow-color);
             transition: background-color 0.3s, border-color 0.3s, color 0.3s, box-shadow 0.3s;
         }
         .preview-header h2 {
             margin: 0;
-            padding: 0; 
-            font-size: 0.95em; 
+            padding: 0;
+            font-size: 0.95em;
             font-weight: inherit;
             background-color: transparent;
             border: none;
@@ -193,7 +193,7 @@
             background-color: var(--button-hover-bg-color);
         }
         .fullscreen-icon {
-            font-size: 1.1em; 
+            font-size: 1.1em;
             line-height: 1; /* Prevent icon from affecting button height */
         }
 
@@ -202,28 +202,28 @@
             flex-grow: 1;
             width: 100%;
             border: 1px solid var(--border-color);
-            background-color: #fff; 
+            background-color: #fff;
             box-shadow: 0 3px 8px var(--shadow-color), 0 1px 2px var(--shadow-stronger-color);
             transition: border-color 0.3s, box-shadow 0.3s;
         }
         body.dark-theme #preview-frame {
-             background-color: var(--pane-bg-color); 
+             background-color: var(--pane-bg-color);
         }
         .preview-header + #preview-frame { /* Selector for iframe directly after header */
             border-top-left-radius: 0;
             border-top-right-radius: 0;
-            border-top-color: transparent; 
+            border-top-color: transparent;
         }
 
 
         .controls-container {
             padding: 12px 18px;
             background-color: var(--control-bg-color);
-            backdrop-filter: blur(10px) saturate(180%); 
+            backdrop-filter: blur(10px) saturate(180%);
             -webkit-backdrop-filter: blur(10px) saturate(180%);
             display: flex;
-            flex-wrap: wrap; 
-            gap: 12px; 
+            flex-wrap: wrap;
+            gap: 12px;
             align-items: center;
             box-shadow: 0 -2px 5px var(--shadow-color);
             border-top: 1px solid var(--border-color);
@@ -232,16 +232,16 @@
             z-index: 10; /* Ensure it's above body content if any overlap happens */
         }
 
-        .controls-container button, 
-        .controls-container select, 
+        .controls-container button,
+        .controls-container select,
         .controls-container input[type="text"] {
-            padding: 8px 14px; 
+            padding: 8px 14px;
             border: 1px solid var(--button-border-color);
-            border-radius: 8px; 
+            border-radius: 8px;
             background-color: var(--button-bg-color);
             color: var(--button-text-color);
             cursor: pointer;
-            font-size: 0.9em; 
+            font-size: 0.9em;
             font-weight: 500;
             transition: background-color 0.2s, border-color 0.2s, color 0.2s, box-shadow 0.2s;
             box-shadow: 0 1px 2px rgba(0,0,0,0.05);
@@ -258,18 +258,18 @@
         .controls-container select {
             background-color: var(--input-bg-color);
             border: 1px solid var(--input-border-color);
-            color: var(--text-color); 
+            color: var(--text-color);
             box-shadow: inset 0 1px 2px rgba(0,0,0,0.03);
         }
         .controls-container input[type="text"]:focus,
         .controls-container select:focus {
             outline: none;
             border-color: var(--accent-color);
-            box-shadow: 0 0 0 2px rgba(0, 122, 255, 0.3); 
+            box-shadow: 0 0 0 2px rgba(0, 122, 255, 0.3);
         }
 
         .controls-container input[type="text"] {
-            min-width: 160px; 
+            min-width: 160px;
         }
         .controls-container label {
             font-size: 0.9em;
@@ -279,17 +279,17 @@
         .control-group {
             display: flex;
             align-items: center;
-            gap: 8px; 
+            gap: 8px;
         }
         .spacer {
-            flex-grow: 1; 
+            flex-grow: 1;
         }
-        
+
         #delete-preset {
-            padding: 8px 10px; 
+            padding: 8px 10px;
         }
         #toggle-theme {
-            padding: 8px 10px; 
+            padding: 8px 10px;
         }
 
         .app-footer {
@@ -318,7 +318,7 @@
             padding: 0;
             margin: 0;
             z-index: 1000;
-            background-color: var(--bg-color); 
+            background-color: var(--bg-color);
             border-radius: 0;
             box-shadow: none;
         }
@@ -355,18 +355,36 @@
 
         body.preview-fullscreen #preview-frame {
             width: 100%;
-            height: 100%; 
+            height: 100%;
             border: none;
             border-radius: 0;
             box-shadow: none;
-            margin-top: 0; 
+            margin-top: 0;
         }
 
+    
+        /* One clear heading and legible controls at every width. */
+        .device-banner { padding: 15px 18px 7px; background: var(--bg-color); }
+        .device-banner h1 { margin: 0; font-size: clamp(1.25rem, 3vw, 1.6rem); font-weight: 650; letter-spacing: -.025em; }
+        .device-banner p { margin: 4px 0 0; color: var(--text-color-secondary); }
+        button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--accent-color); outline-offset: 2px; }
+        #save-preset { background: #175dc6; color: white; }
+        #save-preset:hover { background: #124d9f; }
+        @media (max-width: 600px) {
+            body { height: auto; min-height: 100dvh; }
+            .editor-container { min-height: 235px; flex-basis: auto; }
+            .editor-pane textarea { min-height: 162px; overflow: auto; }
+            #preview-frame { min-height: 220px; }
+            .controls button, .controls select { min-height: 40px; }
+        }
     </style>
 </head>
 <body>
 
-    <div id="device-banner" class="device-banner"></div>
+    <header class="device-banner">
+        <h1>Animation Playground</h1>
+        <p>Edit HTML or CSS to see it move.</p>
+    </header>
 
     <div class="editor-container">
         <div class="editor-pane">
@@ -383,11 +401,11 @@
         <div class="preview-header">
             <h2>Live Preview</h2>
             <button id="toggle-fullscreen-preview" title="Toggle Fullscreen Preview">
-                <span class="fullscreen-icon">🖼️</span>
+                
                 <span class="fullscreen-text">Fullscreen</span>
             </button>
         </div>
-        <iframe id="preview-frame" sandbox="allow-scripts allow-same-origin" title="Live Preview of HTML and CSS"></iframe>
+        <iframe id="preview-frame" sandbox="" title="Live Preview of HTML and CSS"></iframe>
     </div>
 
     <div class="controls-container">
@@ -395,13 +413,13 @@
             <input type="text" id="preset-name" placeholder="Preset Name" aria-label="Preset Name">
             <button id="save-preset">Save Preset</button>
         </div>
-        
+
         <div class="control-group">
             <label for="load-preset-select">Load Preset:</label>
             <select id="load-preset-select" aria-label="Load Preset">
                 <option value="">-- Select Preset --</option>
             </select>
-            <button id="delete-preset" title="Delete Selected Preset">🗑️ Delete</button>
+            <button id="delete-preset" title="Delete Selected Preset">Delete</button>
         </div>
 
         <div class="control-group">
@@ -418,7 +436,7 @@
             <input type="file" id="import-presets-file" accept="application/json" style="display:none" />
         </div>
         <div class="spacer"></div>
-        <button id="toggle-theme" title="Toggle Light/Dark Theme">🌓 Theme</button>
+        <button id="toggle-theme" title="Toggle Light/Dark Theme">Dark mode</button>
     </div>
 
     <footer class="app-footer">
@@ -430,7 +448,7 @@
         const htmlEditor = document.getElementById('html-editor');
         const cssEditor = document.getElementById('css-editor');
         const previewFrame = document.getElementById('preview-frame');
-        
+
         const savePresetButton = document.getElementById('save-preset');
         const loadPresetSelect = document.getElementById('load-preset-select');
         const deletePresetButton = document.getElementById('delete-preset');
@@ -449,33 +467,53 @@
 
 
         // --- Constants ---
-        const PRESETS_STORAGE_KEY = 'cssAnimationPlaygroundPresets_v2'; 
+        const PRESETS_STORAGE_KEY = 'cssAnimationPlaygroundPresets_v2';
         const THEME_STORAGE_KEY = 'cssAnimationPlaygroundTheme_v2';
         const LAST_CONTENT_STORAGE_KEY = 'cssAnimationPlaygroundLastContent_v2';
 
+
+        // Keep the editor usable when storage is disabled, full, or malformed.
+        // Drafts and imported previews never share the editor's origin.
+        const sessionFallback = new Map();
+        function readStored(key, fallback = null) {
+            if (sessionFallback.has(key)) return sessionFallback.get(key);
+            try {
+                const raw = localStorage.getItem(key);
+                return raw === null ? fallback : JSON.parse(raw);
+            } catch {
+                return fallback;
+            }
+        }
+        function writeStored(key, value) {
+            sessionFallback.set(key, value);
+            try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* per-tab fallback */ }
+        }
+        const validContent = value => value && typeof value.html === 'string' && typeof value.css === 'string';
+        const validPreset = value => validContent(value) && typeof value.id === 'string' && typeof value.name === 'string' && value.name.trim();
+        function readTheme() {
+            try { return localStorage.getItem(THEME_STORAGE_KEY); } catch { return null; }
+        }
 
         // --- Live Preview Update ---
         let previewUpdateTimeout;
         function schedulePreviewUpdate() {
             clearTimeout(previewUpdateTimeout);
-            previewUpdateTimeout = setTimeout(updatePreview, 250); 
+            previewUpdateTimeout = setTimeout(updatePreview, 250);
         }
 
         function updatePreview() {
             const htmlContent = htmlEditor.value;
             const cssContent = cssEditor.value;
 
-            localStorage.setItem(LAST_CONTENT_STORAGE_KEY, JSON.stringify({html: htmlContent, css: cssContent}));
+            writeStored(LAST_CONTENT_STORAGE_KEY, {html: htmlContent, css: cssContent});
 
-            const previewDocument = previewFrame.contentDocument || previewFrame.contentWindow.document;
-            
-            previewDocument.open();
-            previewDocument.write(`
+            previewFrame.srcdoc = `
                 <!DOCTYPE html>
                 <html lang="en">
                 <head>
                     <meta charset="UTF-8">
                     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https:; img-src data: blob: https:; font-src data: https:; base-uri 'none'; form-action 'none'">
                     <style>
                         /* Basic reset for preview */
                         body { margin: 0; padding: 10px; box-sizing: border-box; font-family: ${getComputedStyle(document.body).fontFamily}; }
@@ -486,8 +524,7 @@
                     ${htmlContent}
                 </body>
                 </html>
-            `);
-            previewDocument.close();
+            `;
         }
 
         // --- Event Listeners for Editors ---
@@ -496,29 +533,29 @@
 
         // --- Preset Management ---
         function getPresets() {
-            const presetsJson = localStorage.getItem(PRESETS_STORAGE_KEY);
-            return presetsJson ? JSON.parse(presetsJson) : [];
+            const saved = readStored(PRESETS_STORAGE_KEY, []);
+            return Array.isArray(saved) ? saved.filter(validPreset) : [];
         }
 
         function savePresets(presets) {
-            localStorage.setItem(PRESETS_STORAGE_KEY, JSON.stringify(presets));
-            populatePresetDropdown(); 
+            writeStored(PRESETS_STORAGE_KEY, presets);
+            populatePresetDropdown();
         }
 
         function populatePresetDropdown() {
             const presets = getPresets();
-            const currentSelectedValue = loadPresetSelect.value; 
+            const currentSelectedValue = loadPresetSelect.value;
             loadPresetSelect.innerHTML = '<option value="">-- Select Preset --</option>';
-            
-            presets.sort((a, b) => a.name.localeCompare(b.name)); 
 
-            presets.forEach((preset) => { 
+            presets.sort((a, b) => a.name.localeCompare(b.name));
+
+            presets.forEach((preset) => {
                 const option = document.createElement('option');
-                option.value = preset.id; 
+                option.value = preset.id;
                 option.textContent = preset.name;
                 loadPresetSelect.appendChild(option);
             });
-            
+
             if (presets.find(p => p.id === currentSelectedValue)) {
                 loadPresetSelect.value = currentSelectedValue;
             }
@@ -547,10 +584,10 @@
             } else {
                 presets.push({ id: Date.now().toString(), name, html, css });
             }
-            
+
             savePresets(presets);
             alert(`Preset "${name}" saved!`);
-            
+
             const savedPreset = presets.find(p => p.name === name);
             if (savedPreset) {
                  loadPresetSelect.value = savedPreset.id;
@@ -570,8 +607,8 @@
             if (selectedPreset) {
                 htmlEditor.value = selectedPreset.html;
                 cssEditor.value = selectedPreset.css;
-                presetNameInput.value = selectedPreset.name; 
-                updatePreview(); 
+                presetNameInput.value = selectedPreset.name;
+                updatePreview();
             }
         });
 
@@ -588,15 +625,9 @@
             if (selectedPreset && confirm(`Are you sure you want to delete preset "${selectedPreset.name}"?`)) {
                 presets = presets.filter(p => p.id !== selectedValue);
                 savePresets(presets);
-                presetNameInput.value = ''; 
+                presetNameInput.value = '';
                 alert(`Preset "${selectedPreset.name}" deleted.`);
-                if (loadPresetSelect.options.length > 1) { 
-                    loadPresetSelect.selectedIndex = 0; 
-                } else { 
-                    htmlEditor.value = ''; 
-                    cssEditor.value = '';
-                    updatePreview();
-                }
+                loadPresetSelect.selectedIndex = 0;
             }
         });
 
@@ -605,7 +636,7 @@
             if (!navigator.clipboard) {
                 const textArea = document.createElement("textarea");
                 textArea.value = text;
-                textArea.style.position = "fixed"; 
+                textArea.style.position = "fixed";
                 document.body.appendChild(textArea);
                 textArea.focus();
                 textArea.select();
@@ -639,7 +670,7 @@
             document.body.appendChild(element);
             element.click();
             document.body.removeChild(element);
-            URL.revokeObjectURL(url);
+            setTimeout(() => URL.revokeObjectURL(url), 1000);
         }
 
         downloadHtmlButton.addEventListener('click', () => {
@@ -650,7 +681,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Animation Preview</title>
     <style>
-body { font-family: ${getComputedStyle(document.body).fontFamily}; } 
+body { font-family: ${getComputedStyle(document.body).fontFamily}; }
 ${cssEditor.value}
     </style>
 </head>
@@ -697,7 +728,7 @@ ${htmlEditor.value}
                     let presets = getPresets();
                     let changed = false;
                     imported.forEach(p => {
-                        if (p && p.id && p.name && typeof p.html === 'string' && typeof p.css === 'string' && !presets.some(ex => ex.id === p.id)) {
+                        if (validPreset(p) && !presets.some(ex => ex.id === p.id)) {
                             presets.push(p);
                             changed = true;
                         }
@@ -720,17 +751,16 @@ ${htmlEditor.value}
         function applyTheme(theme) {
             if (theme === 'dark') {
                 document.body.classList.add('dark-theme');
-                toggleThemeButton.textContent = '☀️'; 
+                toggleThemeButton.textContent = 'Light mode';
                 toggleThemeButton.title = 'Switch to Light Theme';
             } else {
                 document.body.classList.remove('dark-theme');
-                toggleThemeButton.textContent = '🌙'; 
+                toggleThemeButton.textContent = 'Dark mode';
                 toggleThemeButton.title = 'Switch to Dark Theme';
             }
-            localStorage.setItem(THEME_STORAGE_KEY, theme);
-            updatePreview(); 
+            try { localStorage.setItem(THEME_STORAGE_KEY, theme); } catch { /* non-persistent theme */ }
         }
-        
+
         toggleThemeButton.addEventListener('click', () => {
             const currentTheme = document.body.classList.contains('dark-theme') ? 'dark' : 'light';
             applyTheme(currentTheme === 'light' ? 'dark' : 'light');
@@ -768,31 +798,31 @@ ${htmlEditor.value}
 
 
         // --- Built-in Examples ---
-        const builtInExamples = [ 
+        const builtInExamples = [
             {
                 id: "example-bouncing-ball",
                 name: "Bouncing Element",
                 html: `<div class="bouncy-element">BOUNCE</div>`,
-                css: `body { 
-    display: flex; 
-    justify-content: center; 
-    align-items: center; 
-    min-height: 90vh; 
-    background-color: #eef2f7; 
-    margin: 0; 
-    overflow: hidden; 
+                css: `body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 90vh;
+    background-color: #eef2f7;
+    margin: 0;
+    overflow: hidden;
 }
 .bouncy-element {
-  width: 100px; 
+  width: 100px;
   height: 100px;
-  background-color: var(--accent-color, #007aff); 
+  background-color: var(--accent-color, #007aff);
   color: white;
   font-weight: bold;
   font-size: 0.9em;
   display: flex;
   justify-content: center;
   align-items: center;
-  border-radius: 50%; 
+  border-radius: 50%;
   box-shadow: 0 5px 15px rgba(0,0,0,0.15);
   animation: bounce-effect 2s infinite cubic-bezier(0.280, 0.840, 0.420, 1);
 }
@@ -810,21 +840,21 @@ ${htmlEditor.value}
                 id: "example-pulsing-button",
                 name: "Pulsing Button",
                 html: `<button class="pulse-button">Click Me!</button>`,
-                css: `body { 
-    display: flex; 
-    justify-content: center; 
-    align-items: center; 
-    min-height: 90vh; 
-    background-color: #f0f0f0; 
-    margin: 0; 
+                css: `body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 90vh;
+    background-color: #f0f0f0;
+    margin: 0;
 }
 .pulse-button {
   padding: 12px 24px;
   font-size: 1em;
   color: white;
-  background-color: #34c759; 
+  background-color: #34c759;
   border: none;
-  border-radius: 8px; 
+  border-radius: 8px;
   cursor: pointer;
   outline: none;
   box-shadow: 0 3px 5px rgba(0,0,0,0.1);
@@ -854,17 +884,17 @@ ${htmlEditor.value}
                 id: "example-spinning-loader",
                 name: "Activity Indicator",
                 html: `<div class="loader"></div>`,
-                css: `body { 
-    display: flex; 
-    justify-content: center; 
-    align-items: center; 
-    min-height: 90vh; 
-    background-color: #e5e5ea; 
-    margin: 0; 
+                css: `body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 90vh;
+    background-color: #e5e5ea;
+    margin: 0;
 }
 .loader {
-  border: 5px solid rgba(0,0,0,0.1); 
-  border-top: 5px solid #6c6c70; 
+  border: 5px solid rgba(0,0,0,0.1);
+  border-top: 5px solid #6c6c70;
   border-radius: 50%;
   width: 50px;
   height: 50px;
@@ -880,25 +910,25 @@ ${htmlEditor.value}
                 id: "example-text-focus",
                 name: "Text Reveal",
                 html: `<h1 class="focus-in-text">HELLO</h1>`,
-                css: `body { 
-    display: flex; 
-    justify-content: center; 
-    align-items: center; 
-    min-height: 90vh; 
-    background-color: #000; 
-    margin: 0; 
+                css: `body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 90vh;
+    background-color: #000;
+    margin: 0;
     overflow: hidden;
 }
 .focus-in-text {
-    font-family: var(--system-font); 
-    font-weight: 300; 
+    font-family: var(--system-font);
+    font-weight: 300;
     font-size: 6rem;
     color: #fff;
-    letter-spacing: 0.5em; 
-    filter: blur(8px); 
-    opacity: 0; 
+    letter-spacing: 0.5em;
+    filter: blur(8px);
+    opacity: 0;
     animation: focus-in-effect 2s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
-    animation-delay: 0.3s; 
+    animation-delay: 0.3s;
 }
 
 @keyframes focus-in-effect {
@@ -909,7 +939,7 @@ ${htmlEditor.value}
         transform: scale(1.1);
     }
     100% {
-        letter-spacing: 0; 
+        letter-spacing: 0;
         filter: blur(0);
         opacity: 1;
         transform: scale(1);
@@ -920,26 +950,14 @@ ${htmlEditor.value}
 
 
         // --- Initial Load ---
-        function detectDeviceType() {
-            const ua = navigator.userAgent;
-            if (/iPad|Tablet/i.test(ua)) return 'iPad';
-            if (/Mobi/i.test(ua)) return 'Mobile';
-            return 'Desktop';
-        }
-
         function initializeApp() {
             // Set current year in footer
             if(currentYearSpan) {
                 currentYearSpan.textContent = new Date().getFullYear();
             }
 
-            const banner = document.getElementById('device-banner');
-            if (banner) {
-                banner.textContent = `You are using ${detectDeviceType()}`;
-            }
-
             // Load and apply theme
-            const savedTheme = localStorage.getItem(THEME_STORAGE_KEY);
+            const savedTheme = readTheme();
             if (savedTheme) {
                 applyTheme(savedTheme);
             } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
@@ -950,27 +968,26 @@ ${htmlEditor.value}
 
             // Populate presets
             let presets = getPresets();
-            if (presets.length === 0) { 
-                const defaultExamples = JSON.parse(JSON.stringify(builtInExamples)); 
+            if (presets.length === 0) {
+                const defaultExamples = JSON.parse(JSON.stringify(builtInExamples));
                 defaultExamples.forEach(ex => {
                     if (!presets.some(p => p.id === ex.id)) {
                         presets.push(ex);
                     }
                 });
-                savePresets(presets); 
+                savePresets(presets);
             } else {
-                populatePresetDropdown(); 
+                populatePresetDropdown();
             }
-            
+
             // Load last content or first example
-            const lastContentJson = localStorage.getItem(LAST_CONTENT_STORAGE_KEY);
+            const lastContent = readStored(LAST_CONTENT_STORAGE_KEY);
             let initialHtml = '';
             let initialCss = '';
-            let initialName = ''; 
+            let initialName = '';
             let initialPresetId = '';
 
-            if (lastContentJson) {
-                const lastContent = JSON.parse(lastContentJson);
+            if (validContent(lastContent)) {
                 initialHtml = lastContent.html;
                 initialCss = lastContent.css;
                 const matchingPreset = getPresets().find(p => p.html === initialHtml && p.css === initialCss);
@@ -979,7 +996,7 @@ ${htmlEditor.value}
                     initialPresetId = matchingPreset.id;
                 }
             } else {
-                presets = getPresets(); 
+                presets = getPresets();
                 if (presets.length > 0) {
                     initialHtml = presets[0].html;
                     initialCss = presets[0].css;
@@ -987,14 +1004,14 @@ ${htmlEditor.value}
                     initialPresetId = presets[0].id;
                 }
             }
-            
+
             htmlEditor.value = initialHtml;
             cssEditor.value = initialCss;
             presetNameInput.value = initialName;
             if(initialPresetId) loadPresetSelect.value = initialPresetId;
             else if (loadPresetSelect.options.length > 0) loadPresetSelect.selectedIndex = 0;
-            
-            updatePreview(); 
+
+            updatePreview();
         }
 
         document.addEventListener('DOMContentLoaded', initializeApp);
